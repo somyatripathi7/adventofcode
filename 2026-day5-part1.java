@@ -115,10 +115,10 @@ class Solution {
 		String s = sc.nextLine();
 		sc.close();
 		List<Object> l = parse(s);
-		Set<Integer> possible = new TreeSet<>();
+		Set<Integer> possible = new HashSet<>();
 		possible.add(0);
 		for(int i = 0; i < 3; i++) {
-			Set<Integer> newPossible = new TreeSet<>(possible);
+			Set<Integer> newPossible = new HashSet<>(possible);
 			for(int v: possible) {
 				for(int j = 0; j < l.size(); j++) {
 					Object op = l.get(j);
